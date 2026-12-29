@@ -489,7 +489,7 @@ export class NotionToMarkdown {
           //@ts-ignore
           if (content.type == "mention" && content.mention.type == 'link_mention' && content.mention.link_mention.title) plain_text = content.mention.link_mention.title;
           //@ts-ignore
-          if (content.type == "mention" && content.mention.type == 'page') plain_text = "nmd_mw_mention_begin"+content.mention.page.id+"nmd_mw_mention_end";
+          if (content.type == "mention" && content.mention.type == 'page') plain_text = "nmd_mw_notion_mention_begin"+content.mention.page.id+"nmd_mw_notion_mention_end";
 
           /*
           if (content.type === "text"){
@@ -597,7 +597,7 @@ export class NotionToMarkdown {
           if (block[type].caption[0]){
             cap1 = "\n<div style='text-align: center;'>"+block[type].caption[0].plain_text+"</div>";
             //captionがあるときは直前のpreのbottomの余白を狭めたいのでマーカーを入れる
-            cap0 = "nmd_mw_mark_cap\n"
+            cap0 = "nmd_mw_notion_mark_cap\n"
           }
           parsedData = cap0+md.codeBlock(codeContent, language)+cap1;
         }

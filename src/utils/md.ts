@@ -28,7 +28,7 @@ export const underline = (text: string) => {
 };
 
 export const link = (text: string, href: string) => {
-  return `[${text}](${href}) nmd_mw_mark_link`;
+  return `[${text}](${href}) nmd_mw_notion_mark_link`;
 };
 
 export const codeBlock = (text: string, language?: string) => {
